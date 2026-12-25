@@ -1,0 +1,3 @@
+release/*.xlsm binary
+release/*.accdb binary
+release/version.txt -text

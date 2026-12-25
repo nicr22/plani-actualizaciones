@@ -1,5 +1,0 @@
-{
-  "outputDirectory": "public",
-  "functions": { "api/entrega.js": { "includeFiles": "release/**", "maxDuration": 15 } },
-  "headers": [ { "source": "/(.*)", "headers": [ { "key": "X-Robots-Tag", "value": "noindex" } ] } ]
-}
