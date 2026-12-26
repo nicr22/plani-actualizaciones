@@ -1,0 +1,3 @@
+serie=20261225221530
+equipos=
+firma=pg+DdJlcE4unH2Vn4ciVoUdrxre1zh7RYUq7GaN6DaCUj0yd/SMFaehz7RBb8CP38jGznpxGfkt1+zLu1lMSAg==
