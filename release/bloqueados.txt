@@ -1,3 +1,5 @@
-serie=20261225221530
+serie=20261225234351
 equipos=
-firma=pg+DdJlcE4unH2Vn4ciVoUdrxre1zh7RYUq7GaN6DaCUj0yd/SMFaehz7RBb8CP38jGznpxGfkt1+zLu1lMSAg==
+firma=JivzjpUJyg6vUYEguxJjIpHinkw6RCx8olbfmtPhB1LpAWE4anrWD0KBElwu7YBBvpVE5Qh8jvH4Tkpvpy4TkA==
+licencias=
+firma2=w7UeLXLfM2Yo6Gz5xdT37zOsm1SYtrZOMwgr4PNWGLnP+khAGqjv4S9u827Lfy1/LNSQAWknBlvmbv10iFV2yw==
